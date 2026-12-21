@@ -37,7 +37,7 @@ jobs:
 
       - name: Upload Scorecard results to GitHub Security
         if: always()  # upload even if scorecard step errored, as long as SARIF exists
-        uses: github/codeql-action/upload-sarif@85fbd84f16fa50e45d9220231f4d97196476e3bf  # v4
+        uses: github/codeql-action/upload-sarif@ae92842b0e1a71cb1096410484456aebdbfe6541  # v4
         with:
           sarif_file: scorecard.sarif
           category: scorecard
